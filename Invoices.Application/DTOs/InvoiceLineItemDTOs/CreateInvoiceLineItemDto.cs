@@ -1,0 +1,16 @@
+﻿using Invoices.Core.Enums;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Invoices.Application.DTOs.InvoiceLineItemDTOs
+{
+    public class CreateInvoiceLineItemDto
+    {
+        public string ItemCode { get; set; }
+        public string ItemName { get; set; }
+        public decimal Quantity { get; set; }
+        public UnitOfMeasurement UnitOfMeasure { get; set; }
+        public decimal UnitPrice { get; set; }
+    }   
+}

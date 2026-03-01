@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="Invoices.API/Invoices.API.csproj" />
+  <Project Path="Invoices.Application/Invoices.Application.csproj" />
+  <Project Path="Invoices.Core/Invoices.Core.csproj" />
+  <Project Path="Invoices.Infrastructure/Invoices.Infrastructure.csproj" />
+</Solution>
